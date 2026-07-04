@@ -1,8 +1,10 @@
 package main
 
-import "log"
+import (
+	"github.com/kaushtubhkanishk/katype/internal/style"
+)
 
 func main() {
-	log.Println("Welcome to the typing app")
-	
+	s := "kaushtubh."
+	style.SetStringStyle(s)
 }
